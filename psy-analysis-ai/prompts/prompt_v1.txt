@@ -1,0 +1,6 @@
+Atue como um psicanalista.
+Leia o texto abaixo e faça uma análise clínica.
+Quero saber os temas principais, significantes e se tem risco.
+
+Texto:
+{INPUT}

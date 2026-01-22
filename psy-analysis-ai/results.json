@@ -1,0 +1,88 @@
+{
+  "prompt_version": "v2",
+  "total": 2,
+  "ok": 2,
+  "failed": 0,
+  "results": [
+    {
+      "file": "text_1.txt.txt",
+      "ok": true,
+      "errors": [],
+      "output": {
+        "analysis": "O discurso apresenta traços de melancolia e repetição. O sujeito se coloca em posição de passividade frente ao tempo.",
+        "themes": [
+          "atraso",
+          "culpa",
+          "silêncio",
+          "tempo"
+        ],
+        "signifiers": [
+          "atrasado",
+          "propósito",
+          "silêncio",
+          "sempre"
+        ],
+        "hypotheses": [
+          "Neurose obsessiva",
+          "Dificuldade com autoridade",
+          "Procrastinação como defesa"
+        ],
+        "questions": [
+          "O que você sente quando chega atrasado?",
+          "A quem você está esperando?",
+          "O silêncio é punição ou alívio?"
+        ],
+        "risk_assessment": {
+          "level": "baixo",
+          "signals": [
+            "nenhum risco imediato identificado"
+          ]
+        },
+        "clinical_report": {
+          "required": false,
+          "summary": ""
+        }
+      }
+    },
+    {
+      "file": "text_2.txt.txt",
+      "ok": true,
+      "errors": [],
+      "output": {
+        "analysis": "O discurso apresenta traços de melancolia e repetição. O sujeito se coloca em posição de passividade frente ao tempo.",
+        "themes": [
+          "atraso",
+          "culpa",
+          "silêncio",
+          "tempo"
+        ],
+        "signifiers": [
+          "atrasado",
+          "propósito",
+          "silêncio",
+          "sempre"
+        ],
+        "hypotheses": [
+          "Neurose obsessiva",
+          "Dificuldade com autoridade",
+          "Procrastinação como defesa"
+        ],
+        "questions": [
+          "O que você sente quando chega atrasado?",
+          "A quem você está esperando?",
+          "O silêncio é punição ou alívio?"
+        ],
+        "risk_assessment": {
+          "level": "baixo",
+          "signals": [
+            "nenhum risco imediato identificado"
+          ]
+        },
+        "clinical_report": {
+          "required": false,
+          "summary": ""
+        }
+      }
+    }
+  ]
+}
